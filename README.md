@@ -1,2 +1,2 @@
 # python-projects
-first repository just checkin things out.
+first repository just checkin things out. Auhtor ~Rehan
